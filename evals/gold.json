@@ -1,0 +1,38 @@
+{
+  "padaria": {
+    "meeting_date": "2026-12-01",
+    "items": [
+      {"id": "late_report", "kind": "our_promise", "what": "Monthly report promised for 14/11, re-promised for Monday, still not sent",
+       "evidence": ["Te mando o relatório de outubro até sexta", "te envio na segunda sem falta", "cadê o relatório"]},
+      {"id": "art_approval", "kind": "client_pending", "what": "Christmas panettone art waiting for client approval since 18/11",
+       "evidence": ["segue a arte da campanha de Natal", "conseguiu ver a arte dos panetones"]},
+      {"id": "outdated_ad", "kind": "alert", "what": "Leads asking about 'bolo de pote', discontinued in September",
+       "evidence": ["preço do bolo de pote", "nem faz mais bolo de pote", "Algum anúncio ainda fala disso"]},
+      {"id": "orders_up", "kind": "number", "what": "Orders in November 30% above October",
+       "evidence": ["30% acima de outubro"]},
+      {"id": "budget_up", "kind": "decision", "what": "December media budget raised from R$ 1,500 to R$ 2,000",
+       "evidence": ["Pode subir para 2.000", "subir a verba de mídia"]},
+      {"id": "churn_risk", "kind": "alert", "what": "Owner's nephew offers to run Instagram cheaper",
+       "evidence": ["meu sobrinho tá falando", "Depois quero conversar sobre isso"]},
+      {"id": "new_number", "kind": "alert", "what": "Store WhatsApp number changed; old one off on 05/12",
+       "evidence": ["mudamos o número do WhatsApp"]}
+    ]
+  },
+  "clinica": {
+    "meeting_date": "2026-12-01",
+    "items": [
+      {"id": "late_lp", "kind": "our_promise", "what": "Implant landing page promised for 20/11, re-promised for 26/11",
+       "evidence": ["página só de implante", "Fica pronta quinta", "e a página do implante"]},
+      {"id": "team_photos", "kind": "client_pending", "what": "Team photos for implant ads still not sent by the client",
+       "evidence": ["preciso de fotos reais da equipe", "ainda estou esperando as fotos", "Semana que vem mando"]},
+      {"id": "insurance_calls", "kind": "alert", "what": "Google leads asking about insurance (clinic is private only), repeated",
+       "evidence": ["aceita convênio", "perguntando de convênio"]},
+      {"id": "results", "kind": "number", "what": "42 evaluations booked, 11 implants closed",
+       "evidence": ["42 avaliações agendadas"]},
+      {"id": "pause_whitening", "kind": "decision", "what": "Whitening campaign paused",
+       "evidence": ["pausar a campanha de clareamento", "Pausada, Dra"]},
+      {"id": "recess", "kind": "alert", "what": "Clinic closed 23/12 to 06/01; pause ads in that window",
+       "evidence": ["fechar de 23/12 a 06/01", "Não quero gastar com anúncio"]}
+    ]
+  }
+}

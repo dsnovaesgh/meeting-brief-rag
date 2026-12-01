@@ -1,0 +1,21 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev,dense]"
+      - run: ruff check .
+      - run: pytest -q
+      # Retrieval eval runs without an LLM (local embeddings + BM25).
+      # Gate: hybrid retrieval must keep finding every labelled item.
+      - run: python data/make_history.py
+      - run: python evals/run_evals.py --retrieval-only --min-hybrid-retrieval 1.0
