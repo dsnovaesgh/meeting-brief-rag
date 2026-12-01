@@ -88,6 +88,7 @@ tests/          offline tests (fake model)
 - [lead-qualifier-agent](https://github.com/dsnovaesgh/lead-qualifier-agent): WhatsApp sales agent, LangGraph + evals
 - [ads-guardrail-engine](https://github.com/dsnovaesgh/ads-guardrail-engine): LLM proposes ad changes, deterministic guardrails decide
 - [pg-health-monitor](https://github.com/dsnovaesgh/pg-health-monitor): read-only Postgres/Supabase health checks, tested against real Postgres
+- [agent-ops-kit](https://github.com/dsnovaesgh/agent-ops-kit): multi-agent follow-up on the Claude Agent SDK, custom MCP server, guard hooks, evals
 
 ## License
 
